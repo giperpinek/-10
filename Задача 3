@@ -1,0 +1,25 @@
+#Задача сложная и красивая
+
+LIMIT = 150
+found = False
+
+for a in range(1, LIMIT + 1):
+    for b in range(a, LIMIT + 1):
+        for c in range(b, LIMIT + 1):
+            for d in range(c, LIMIT + 1):
+                totALL = a**5 + b**5 + c**5 + d**5
+                for e in range(1, LIMIT + 1):
+                    if totALL == e**5:
+                        print("a, b, c, d, e =", a, b, c, d, e)
+                        print("Сумма a+b+c+d+e =", a + b + c + d + e)
+                        found = True
+                        break
+                if found:
+                    break
+            if found:
+                break
+        if found:
+            break
+    if found:
+        break
+        
